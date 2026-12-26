@@ -4,7 +4,7 @@ A small program that knows what is in a warehouse, where every pallet stands, an
 
 I work as a forklift driver and use a warehouse system on every shift. I wanted to understand what happens behind the screen when a pallet is scanned, so this project is a simple version of one.
 
-> Learning project, built with AI assistance. The warehouse and all of its data are invented. It is not connected to any employer's system.
+> Learning project. The warehouse and all of its data are invented. It is not connected to any employer's system.
 
 ## What it does
 

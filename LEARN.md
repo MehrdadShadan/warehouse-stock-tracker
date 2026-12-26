@@ -39,6 +39,5 @@ Record yourself answering these. Two minutes each.
 1. What does the project do, and why did you make it?
 2. How does shipping an item work, from the command to the database?
 3. What would you improve next?
-4. How did you use AI? *(A good, honest answer: "AI helped me build the first version. I studied every part, and I added this feature myself.")*
 
-When you can answer all four, put it on your CV.
+When you can answer all three, put it on your CV.
